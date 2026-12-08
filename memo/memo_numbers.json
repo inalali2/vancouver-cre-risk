@@ -1,0 +1,95 @@
+{
+  "noi": 670534.2816,
+  "direct_cap": 15777277.2141176,
+  "dcf": 15281332.5462909,
+  "uw_value": 15281332.5462909,
+  "value_per_unit": 318361.094714393,
+  "max_ltv_loan": 9932866.15508907,
+  "max_dscr_loan": 8357405.30211741,
+  "max_dy_loan": 11175571.36,
+  "binding": "DSCR",
+  "requested": 9000000,
+  "loan": 8350000,
+  "debt_service": 558283.447329985,
+  "ltv": 0.546418316249962,
+  "dscr": 1.20106423503484,
+  "debt_yield": 0.0803035067784431,
+  "lender_irr": 0.0558671812332445,
+  "balance": 7702882.42785587,
+  "refi_dscr": 1.16235389048032,
+  "refi_ltv": 0.515061259229823,
+  "ai_prob": 0.305750437241291,
+  "stress_passed": "5 of 7",
+  "recommendation": "Counter offer at $8,350,000 (DSCR limited)",
+  "property": "Illustrative 48 unit purpose built rental apartment building, West End, Vancouver",
+  "segment": "027 | MULTIPLE DWELLING",
+  "rate": 0.0533,
+  "amort": 30,
+  "term": 5,
+  "cap_rate": 0.0425,
+  "vacancy": 0.036,
+  "min_dscr": 1.2,
+  "max_ltv": 0.65,
+  "min_dy": 0.06,
+  "stress": [
+    {
+      "name": "Base case",
+      "dscr": 1.20106423503484,
+      "ltv": 0.546418316249962,
+      "result": "Pass",
+      "value_shock": 0
+    },
+    {
+      "name": "Rents fall and vacancy rises",
+      "dscr": 0.962273636750804,
+      "ltv": 0.682013381590479,
+      "result": "Fail",
+      "value_shock": 0
+    },
+    {
+      "name": "Cap rates rise",
+      "dscr": 1.20106423503484,
+      "ltv": 0.622637815032782,
+      "result": "Pass",
+      "value_shock": 0
+    },
+    {
+      "name": "Rates rise at refinance",
+      "dscr": 1.02335301652988,
+      "ltv": 0.546418316249962,
+      "result": "Pass",
+      "value_shock": 0
+    },
+    {
+      "name": "AI model: 5th percentile value drop for segment",
+      "dscr": 1.20106423503484,
+      "ltv": 0.641126876333528,
+      "result": "Pass",
+      "value_shock": -0.14772202442235
+    },
+    {
+      "name": "AI model: segment's worst historical year",
+      "dscr": 1.20106423503484,
+      "ltv": 0.589073713089977,
+      "result": "Pass",
+      "value_shock": -0.0724109663903816
+    },
+    {
+      "name": "Combined severe",
+      "dscr": 0.819894223948435,
+      "ltv": 0.77714693872443,
+      "result": "Fail",
+      "value_shock": 0
+    }
+  ],
+  "model": {
+    "test_years": "Pooled test years 2020-2025",
+    "mean_auc": 0.596,
+    "pooled_auc": 0.571,
+    "base_rate": 0.2413,
+    "top_rate": 0.3063,
+    "lift": 1.27,
+    "logit_mean_auc": 0.578,
+    "rule_mean_auc": 0.57
+  }
+}

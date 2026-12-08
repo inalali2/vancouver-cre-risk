@@ -1,0 +1,130 @@
+{
+  "target": "next year, assessed value does 5+ points worse than the median Vancouver income property",
+  "universe": "whole parcels (not strata units) in multiple dwelling, commercial, industrial, comprehensive development and historical area zones",
+  "test_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "n_test_total": 77530,
+  "n_properties": 18462,
+  "years_in_data": [
+    2016,
+    2026
+  ],
+  "gradient_boosting": {
+    "roc_auc": 0.571,
+    "pr_auc": 0.291,
+    "base_rate": 0.2413,
+    "top_decile_rate": 0.3063,
+    "top_decile_lift": 1.27
+  },
+  "logistic_regression": {
+    "roc_auc": 0.565,
+    "pr_auc": 0.269,
+    "base_rate": 0.2413,
+    "top_decile_rate": 0.2674,
+    "top_decile_lift": 1.11
+  },
+  "neighbourhood_trend_rule": {
+    "roc_auc": 0.551,
+    "pr_auc": 0.271,
+    "base_rate": 0.2413,
+    "top_decile_rate": 0.2488,
+    "top_decile_lift": 1.03
+  },
+  "per_year": [
+    {
+      "test_year": 2020,
+      "n": 11540,
+      "underperform_rate": 0.267,
+      "market_median_change_next_year": -0.025,
+      "auc_ai_model": 0.496,
+      "auc_logistic": 0.342,
+      "auc_rule": 0.366
+    },
+    {
+      "test_year": 2021,
+      "n": 12814,
+      "underperform_rate": 0.266,
+      "market_median_change_next_year": 0.077,
+      "auc_ai_model": 0.569,
+      "auc_logistic": 0.544,
+      "auc_rule": 0.553
+    },
+    {
+      "test_year": 2022,
+      "n": 12870,
+      "underperform_rate": 0.14,
+      "market_median_change_next_year": 0.038,
+      "auc_ai_model": 0.605,
+      "auc_logistic": 0.607,
+      "auc_rule": 0.707
+    },
+    {
+      "test_year": 2023,
+      "n": 12994,
+      "underperform_rate": 0.276,
+      "market_median_change_next_year": 0.013,
+      "auc_ai_model": 0.593,
+      "auc_logistic": 0.545,
+      "auc_rule": 0.655
+    },
+    {
+      "test_year": 2024,
+      "n": 12878,
+      "underperform_rate": 0.237,
+      "market_median_change_next_year": -0.009,
+      "auc_ai_model": 0.63,
+      "auc_logistic": 0.686,
+      "auc_rule": 0.644
+    },
+    {
+      "test_year": 2025,
+      "n": 14434,
+      "underperform_rate": 0.261,
+      "market_median_change_next_year": -0.066,
+      "auc_ai_model": 0.68,
+      "auc_logistic": 0.746,
+      "auc_rule": 0.496
+    }
+  ],
+  "mean_auc": {
+    "ai_model": 0.596,
+    "logistic": 0.578,
+    "rule": 0.57
+  },
+  "model_choice": "Compared 5 variants on the same walk forward years (base, recency weights, no neighbourhood ID, and combinations); kept no neighbourhood ID plus 2 year half life recency weights",
+  "brier_ai_model": 0.1959,
+  "absolute_decline_rate_by_year": {
+    "2016": 0.004,
+    "2017": 0.019,
+    "2018": 0.118,
+    "2019": 0.659,
+    "2020": 0.37,
+    "2021": 0.03,
+    "2022": 0.085,
+    "2023": 0.249,
+    "2024": 0.269,
+    "2025": 0.612
+  },
+  "feature_importance_auc_drop": {
+    "land_share": 0.1254,
+    "value_pct": 0.0665,
+    "value_vs_nbhd": 0.0143,
+    "chg_1y_rel": 0.004,
+    "zone_rel_1y": 0.0034,
+    "years_since_improvement": 0.0022,
+    "vacant_land": -0.0005,
+    "building_age": -0.0019,
+    "nbhd_rel_1y": -0.0036,
+    "zoning_classification": -0.0176,
+    "nbhd_rel_3y": -0.018,
+    "chg_3y_rel": -0.0253
+  },
+  "scored_year": 2026,
+  "segments_scored": 61
+}

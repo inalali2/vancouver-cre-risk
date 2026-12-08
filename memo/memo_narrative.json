@@ -1,0 +1,13 @@
+{
+  "recommendation": "The building supports $8.35 million at 54.6% LTV and a 1.20x DSCR. The requested $9.0 million would cut DSCR to 1.11x, under the 1.20x minimum.",
+  "sizing": "At a 4.25% cap rate and 5.33% loan rate, debt costs 6.69% a year, more than the building yields, so coverage binds well before the 65% LTV cap.",
+  "model": "Gradient boosting trained on 11 years of City of Vancouver assessments (18,462 income property parcels) predicts which properties will trail the market by 5+ points next year. Tested year by year on 2020 to 2025, using only earlier years each time, it averaged a ROC AUC of 0.60, ahead of logistic regression (0.58) and a neighbourhood trend rule (0.57). Its riskiest 10% trailed 30.6% of the time vs 24.1% overall. West End apartments score 30.6%, mainly due to high land share: in 2025, 78% of the highest land share parcels trailed the market.",
+  "stress": "Passes 5 of 7. It absorbs the model's 5th percentile value drop for the segment (14.8%, LTV 64.1%) and a 0.75 point cap rate rise. It fails if rents fall 10% and vacancy rises 3 points (DSCR 0.96x) and in the combined case.",
+  "risks": [
+    "Refinance: $7.70 million due at maturity; a 1.5 point rate rise cuts refinance DSCR to 1.16x. Mitigant: amortization and about 2.2% yearly NOI growth; add a cash sweep below 1.15x.",
+    "Income: a 10% rent drop plus 3 points of vacancy breaks coverage. Mitigant: sitting tenant rents trail turnover rents (CMHC two bedroom $2,333 vs $2,687), so turnover adds income.",
+    "Land value: the model flags above average relative risk. Mitigant: the loan is sized on income, and LTV stays within 65% after the 5th percentile value drop.",
+    "Model limits: modest accuracy (AUC 0.60), assessments lag sales, and market wide drops are not predicted. It is one input alongside the stress test."
+  ],
+  "sources": "City of Vancouver Open Data, property tax report 2016 to 2026 (BC Assessment values); CMHC Rental Market Survey 2026, Tables 1.0 and 6.0, Vancouver CMA; Bank of Canada 5 year Government of Canada bond yield, Dec 4, 2026; cap rate range from 2026 City of Vancouver apartment sales (vancouvermarket.ca). Building and loan request are illustrative."
+}

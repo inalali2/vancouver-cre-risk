@@ -1,0 +1,54 @@
+{
+  "property": {
+    "name": "Illustrative 48 unit purpose built rental apartment building, West End, Vancouver",
+    "segment": "027 | MULTIPLE DWELLING",
+    "units": [
+      12,
+      24,
+      12
+    ],
+    "other_income": 50,
+    "credit_loss": 0.005,
+    "opex_ratio": 0.35,
+    "reserve": 400
+  },
+  "market": {
+    "rents": [
+      1583,
+      1784,
+      2333
+    ],
+    "rent_source": "CMHC Rental Market Survey 2026, Table 6.0: Vancouver CMA average rent, non turnover units, October 2026",
+    "vacancy": 0.036,
+    "vacancy_source": "CMHC Rental Market Survey 2026, Table 1.0: Vancouver CMA vacancy rate, October 2026",
+    "cap_rate": 0.0425,
+    "cap_source": "Assumption within 3.4% to 5.1% cap rates on 2026 City of Vancouver apartment sales (vancouvermarket.ca transaction tracker)",
+    "rent_growth": 0.025,
+    "expense_growth": 0.03,
+    "discount_rate": 0.0625,
+    "exit_spread": 0.0025,
+    "selling_costs": 0.015
+  },
+  "loan": {
+    "requested": 9000000,
+    "goc5": 0.0353,
+    "goc_source": "Bank of Canada benchmark 5 year Government of Canada bond yield, 3.53% on Dec 4, 2026",
+    "spread": 0.018,
+    "amort_years": 30,
+    "term_years": 5,
+    "fee": 0.005
+  },
+  "policy": {
+    "max_ltv": 0.65,
+    "min_dscr": 1.2,
+    "min_debt_yield": 0.06,
+    "stress_min_dscr": 1.0,
+    "stress_max_ltv": 0.75
+  },
+  "stress": {
+    "rent": -0.1,
+    "vacancy": 0.03,
+    "cap": 0.0075,
+    "rate": 0.015
+  }
+}
